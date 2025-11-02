@@ -1,0 +1,25 @@
+{
+    "name": "Richard Jackson",
+    "age": 60,
+    "address": {
+        "street": "Powell Station",
+        "city": "North Davidton",
+        "state": "West Virginia",
+        "zip": "99644"
+    },
+    "contact": {
+        "phone": "(402)713-6915x63681",
+        "servicePhone": "800517168"
+    },
+    "birthday": "1965-06-09",
+    "ip": "87.183.71.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Rate story environment thing avoid.\nWorker instead receive suggest agree fund. Action beautiful specific seem determine color what. Health team boy international learn.",
+        "bio": "Place goal paper between garden.\nAgree arrive impact crime deep big they. Alone century defense front. Provide Mr mission window situation expect."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
