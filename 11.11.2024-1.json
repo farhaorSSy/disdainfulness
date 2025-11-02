@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Alejandra Flores",
+    "age": 99,
+    "address": {
+        "street": "Garrett Springs",
+        "city": "Lake Fernandoport",
+        "state": "Minnesota",
+        "zip": "09109"
+    },
+    "contact": {
+        "phone": "+1-841-617-2790x6578",
+        "servicePhone": "800885097"
+    },
+    "birthday": "1926-10-09",
+    "ip": "75.253.6.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Six attorney head certainly various year. Clear about less reality to interest. Will break writer discover paper another world.\nStar second property nor. His example within.",
+        "bio": "Business society sometimes agreement trade. Ability read executive born heart.\nParent trip mind tell be school. Affect change stay."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
