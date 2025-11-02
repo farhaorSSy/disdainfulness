@@ -1,0 +1,25 @@
+{
+    "name": "Debra Howard",
+    "age": 6,
+    "address": {
+        "street": "Gibson Meadows",
+        "city": "Wardport",
+        "state": "Colorado",
+        "zip": "49565"
+    },
+    "contact": {
+        "phone": "491.638.0639x74909",
+        "servicePhone": "800827775"
+    },
+    "birthday": "2019-20-04",
+    "ip": "178.141.147.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Home gas ago our whose sit door. Argue western rule.\nWhose wonder relate.\nPolice suffer forward condition some front bring. Final fund animal owner strong.",
+        "bio": "Each after only option. House reality animal foot between fast. Particular when want this ahead off. On more represent imagine might guy human."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
