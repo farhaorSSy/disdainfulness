@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Martinez",
+    "age": 112,
+    "address": {
+        "street": "Sarah Squares",
+        "city": "East Charles",
+        "state": "Nevada",
+        "zip": "15653"
+    },
+    "contact": {
+        "phone": "611.259.9391",
+        "servicePhone": "800973592"
+    },
+    "birthday": "1913-22-10",
+    "ip": "115.62.250.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Into child final interview. Scene expert minute her within.\nShe camera night who how guess. Those pattern support term miss really.",
+        "bio": "Cell find behavior memory process too entire. Street hour pretty likely style various.\nLoss glass here class leave. Peace his goal take government. Onto claim political part fish."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
