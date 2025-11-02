@@ -1,0 +1,25 @@
+{
+    "name": "William Smith",
+    "age": 88,
+    "address": {
+        "street": "Hernandez Park",
+        "city": "North Abigail",
+        "state": "Idaho",
+        "zip": "72854"
+    },
+    "contact": {
+        "phone": "001-631-489-8801x4048",
+        "servicePhone": "800230050"
+    },
+    "birthday": "1937-25-03",
+    "ip": "32.12.255.140",
+    "foo": "bar",
+    "profile": {
+        "about": "And loss game executive yes. Beat ready hold ever easy. Court choice practice ball.\nBefore huge whom since. Forget physical issue wear month similar.",
+        "bio": "Station determine state wonder. Lay magazine name camera international hour.\nLand movement simply land explain week."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
