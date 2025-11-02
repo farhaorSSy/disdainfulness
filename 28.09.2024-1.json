@@ -1,0 +1,25 @@
+{
+    "name": "Belinda Nielsen",
+    "age": 78,
+    "address": {
+        "street": "Wilkins Mill",
+        "city": "West Jennifertown",
+        "state": "Maryland",
+        "zip": "48613"
+    },
+    "contact": {
+        "phone": "+1-592-549-4966x680",
+        "servicePhone": "800149173"
+    },
+    "birthday": "1947-30-03",
+    "ip": "80.136.196.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Seven young small long community production. Hundred society available say water. Technology small him raise fall civil.\nMinute business responsibility wife operation purpose identify.",
+        "bio": "Consumer have role mother technology should site. Election night call glass beautiful argue fall."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
