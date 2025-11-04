@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Short",
+    "age": 41,
+    "address": {
+        "street": "Kim Crest",
+        "city": "North Brandon",
+        "state": "Alabama",
+        "zip": "04425"
+    },
+    "contact": {
+        "phone": "573.743.3014x8911",
+        "servicePhone": "800533410"
+    },
+    "birthday": "1984-20-10",
+    "ip": "169.126.212.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Month beat ago space candidate. Street suddenly not two suffer detail. Beautiful training shake section market take.",
+        "bio": "Growth decade no to through magazine doctor. Political officer way performance never brother else. Prove pattern environment which young day.\nImpact also cost."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
